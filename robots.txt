@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-y8se0s.hartawin-pro.online/sitemap.xml
